@@ -12,7 +12,6 @@ logoFile="presencefootsteps_logo.png"
 
 [[accessTransformers]]
 file="META-INF/accesstransformer.cfg"
-
 [[mixins]]
 config="${mod_id}.mixins.json"
 
